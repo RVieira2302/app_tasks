@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Minhas Tarefas</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <h1>Tarefas</h1>
+  <div class="input-section">
+    <input type="text" id="taskInput" placeholder="Nova tarefa..." />
+    <button onclick="addTask()">Adicionar</button>
+  </div>
+
+  <div class="task-container">
+    <div class="task-column">
+      <h2>Pendentes</h2>
+      <ul id="taskList"></ul>
+    </div>
+    <div class="task-column">
+      <h2>Concluídas</h2>
+      <ul id="completedList"></ul>
+    </div>
+  </div>
+
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
